@@ -7,4 +7,4 @@ I am a programmer who specializes in low level languages such as Assembly,C and 
 
 **What I Program**\
 As I stated I mostly specialize in low level programming languages, I mostly code smaller programs like Daemons, Watchdogs, Socket Proxies, Serializers, File Descriptors and even some bigger programs like 
-Compilers, and small compact operating systems like Serenity and Neutrix, 
+Compilers, and small compact operating systems like Serenity and Neutrix. 
