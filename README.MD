@@ -5,6 +5,6 @@
 **Who am I?**\
 I am a programmer who specializes in low level languages such as Assembly, C and Rust. I am a lifelong coder and have started coding since the age of 10, I am also a lifelong gamer and a fan of games like Destiny 2, Halo and Marathon. Video games and art are the whole reason I started coding.
 
-**What I Program**\
+**What I Program and Install**\
 As I stated I mostly specialize in low level programming languages, I mostly code smaller programs like Daemons, Watchdogs, Socket Proxies, Serializers, File Descriptors and even some bigger programs like 
-Compilers, and small compact operating systems like Serenity and Neutrix. 
+Compilers, and small compact operating systems like Serenity and Neutrix. I also install and customize Linux distributions like Linux Mint, Arch Linux, Ubuntu and Debian
