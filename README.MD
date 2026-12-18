@@ -14,8 +14,8 @@ My CompTIA A+ is currently In progress
 I have a Full Stack of Vendor certifications by Coursera:
 
 Google IT Support\
-Microsoft IT Support Technician
-IBM IT Support Technician
-Dell IT Support and Hardware
-Cisco IT Support Operative
+Microsoft IT Support Technician\
+IBM IT Support Technician\
+Dell IT Support and Hardware\
+Cisco IT Support Operative\
 
