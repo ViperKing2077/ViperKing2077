@@ -17,5 +17,5 @@ Google IT Support\
 Microsoft IT Support Technician\
 IBM IT Support Technician\
 Dell IT Support and Hardware\
-Cisco IT Support Operative\
+Cisco IT Support Operative
 
