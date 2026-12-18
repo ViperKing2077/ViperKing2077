@@ -9,8 +9,8 @@ I am a programmer who specializes in low level languages such as Assembly, C and
 As I stated I mostly specialize in low level programming languages, I mostly code smaller programs like Daemons, Watchdogs, Socket Proxies, Serializers, File Descriptors and even some bigger programs like 
 Compilers, and small compact operating systems like Serenity and Neutrix. I also install and customize Linux distributions like Linux Mint, Arch Linux, Ubuntu and Debian.
 
-**Certifications**\
-My CompTIA A+ is currently In progress
+**Certifications And Creditials**\
+My CompTIA A+ is currently In progress, I am currently a student at Estrella Mountain Community College studying Computer Science.
 I have a Full Stack of Vendor certifications by Coursera:
 
 Google IT Support\
