@@ -11,7 +11,7 @@ Compilers, and small compact operating systems like Serenity and Neutrix. I also
 
 **Certifications**
 My CompTIA A+ is currently In progress
-I have a Full Stack of Vendor certifications by Coursera:
+I have a Full Stack of Vendor certifications by Coursera:\
 
 Google IT Support
 Microsoft IT Support Technician
