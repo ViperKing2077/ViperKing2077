@@ -10,7 +10,7 @@ As I stated I mostly specialize in low level programming languages, I mostly cod
 Compilers, and small compact operating systems like Serenity and Neutrix. I also install and customize Linux distributions like Linux Mint, Arch Linux, Ubuntu and Debian.
 
 **Certifications And Creditials**\
-My CompTIA A+ is currently In progress, I am currently a student at Estrella Mountain Community College studying Computer Science.
+My CompTIA A+ is currently In progress, I am currently a active student at Estrella Mountain Community College studying Computer Science.
 I have a Full Stack of Vendor certifications by Coursera:
 
 Google IT Support\
