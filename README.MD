@@ -8,3 +8,6 @@ I am a programmer who specializes in low level languages such as Assembly, C and
 **What I Program and Install**\
 As I stated I mostly specialize in low level programming languages, I mostly code smaller programs like Daemons, Watchdogs, Socket Proxies, Serializers, File Descriptors and even some bigger programs like 
 Compilers, and small compact operating systems like Serenity and Neutrix. I also install and customize Linux distributions like Linux Mint, Arch Linux, Ubuntu and Debian.
+
+**Certifications**\
+
