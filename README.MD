@@ -11,7 +11,7 @@ Compilers, and small compact operating systems like Serenity and Neutrix. I also
 
 **Certifications And Creditials**\
 My CompTIA A+ is currently In progress, I am currently a active student at Estrella Mountain Community College studying Computer Science.
-I have a Full Stack of Vendor certifications by Coursera:
+I am certified by five Vendor certifications by Coursera:
 
 Google IT Support\
 Microsoft IT Support Technician\
